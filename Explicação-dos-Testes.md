@@ -14,3 +14,14 @@ testProcessPayment_ValidExcessPayment
 testProcessPayment_MultiplePayments
 - Testa o processamento de múltiplos pagamentos e verifica se a mensagem é enviada para cada um.
 ```
+
+Executando os Testes
+Para executar os testes, você pode usar o seguinte comando:
+
+`
+./gradlew test
+`
+
+Após a execução, você deve ver os resultados dos testes, indicando se passaram ou falharam. A cobertura de testes pode ser verificada conforme descrito anteriormente usando o JaCoCo.
+
+Essa classe de teste cobre os principais cenários da classe PaymentService, garantindo que sua lógica esteja funcionando corretamente.
